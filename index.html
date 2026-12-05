@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7c8d8">
+  <title>For Prem ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PASSWORD SCREEN -->
+  <section id="lockScreen" class="screen lock-screen">
+    <div class="lock-card">
+      <div class="big-heart">💗</div>
+      <p class="small-heading">A LITTLE WORLD MADE FOR YOU</p>
+      <h1>Hey, Birthday Boy!</h1>
+      <p>Before entering, tell me our secret password...</p>
+
+      <form id="unlockForm" autocomplete="off">
+        <input
+          type="password"
+          id="passwordInput"
+          placeholder="Enter our secret password"
+          aria-label="Secret password"
+        >
+        <button type="submit">Unlock My Surprise 💌</button>
+      </form>
+      <p id="errorMessage"></p>
+      <small>Only my favourite person gets in. 🤭</small>
+    </div>
+  </section>
+
+  <!-- MAIN WEBSITE -->
+  <main id="mainWebsite" class="hidden">
+
+    <nav>
+      <span>♡ A little something for Prem ♡</span>
+      <button id="musicButton" onclick="toggleMusic()">♫ Play Music</button>
+    </nav>
+
+    <!-- BIRTHDAY INTRO -->
+    <section class="hero">
+      <p class="small-heading">22 JANUARY • YOUR SPECIAL DAY</p>
+      <h1>Happy 21st Birthday,<br><span>My Prem ❤️</span></h1>
+
+      <p class="hero-text">
+        One year of us, countless beautiful memories,
+        and a million more moments waiting to happen.
+      </p>
+
+      <a href="#envelope" class="main-button">
+        Your surprise awaits ↓
+      </a>
+
+      <div class="decor-heart">♡</div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="section countdown-section">
+      <p class="small-heading">THE BIG DAY IS COMING</p>
+      <h2>Counting down to you 🎂</h2>
+
+      <div class="countdown">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <!-- ENVELOPE -->
+    <section class="section envelope-section" id="envelope">
+      <p class="small-heading">A LETTER FROM YOUR GIRL</p>
+      <h2>You have a letter, love 💌</h2>
+
+      <div class="envelope" id="envelopeBox">
+        <div class="envelope-flap"></div>
+        <div class="envelope-paper">
+          <span>To my favourite person ❤️</span>
+        </div>
+        <div class="envelope-front">❤️</div>
+      </div>
+
+      <button class="main-button" onclick="openLetter()">
+        Open your letter 💌
+      </button>
+
+      <div id="letterMessage" class="letter-message hidden">
+        <h3>My dearest Prem,</h3>
+
+        <p>
+          Happy 21st birthday, my love! I wish I could pause time
+          whenever I'm with you. This past year has given me so many
+          memories that I want to keep forever.
+        </p>
+
+        <p>
+          Thank you for being my happiness, my comfort and my favourite
+          person. I hope this new chapter brings you everything your
+          heart wishes for. I can't wait to make a thousand more memories
+          with you.
+        </p>
+
+        <p>
+          Here's to 21, to our first year, and to many more years together.
+        </p>
+
+        <h3>Forever yours, ❤️</h3>
+      </div>
+    </section>
+
+    <!-- KISS AND HUG -->
+    <section class="section affection-section">
+      <p class="small-heading">A LITTLE SOMETHING FROM ME</p>
+      <h2>You deserve all my love! 🥹</h2>
+      <p>Since I can't deliver these through the screen...</p>
+
+      <div class="affection-buttons">
+        <button class="kiss-button" onclick="giveKiss()">
+          Get a kiss 💋
+        </button>
+
+        <button class="hug-button" onclick="giveHug()">
+          Get a hug 🫂
+        </button>
+      </div>
+
+      <div id="affectionMessage" class="affection-message">
+        Your kisses and hugs are waiting here!
+      </div>
+
+      <div id="floatingLove"></div>
+
+      <!-- KISS GAME -->
+      <div class="kiss-game">
+        <h3>Do you want a kiss? 😚</h3>
+        <div class="kiss-game-buttons">
+          <button class="yes-kiss" onclick="answerKiss(true)">Yes, please! 💋</button>
+          <button id="noKissButton" class="no-kiss" onclick="answerKiss(false)">No 🙈</button>
+        </div>
+        <p id="kissGameMessage" class="kiss-game-message">Choose carefully... 😏</p>
+      </div>
+    </section>
+
+    <!-- 21 REASONS TO LOVE YOU -->
+    <section class="section reasons-section">
+      <p class="small-heading">21 LITTLE REASONS</p>
+      <h2>Why I love you ❤️</h2>
+      <p>And honestly... I could write forever.</p>
+
+      <div class="reasons-grid">
+        <article><span>01</span><p>Your smile makes everything better.</p></article>
+        <article><span>02</span><p>You make me feel safe and understood.</p></article>
+        <article><span>03</span><p>Your laugh is my favourite sound.</p></article>
+        <article><span>04</span><p>You care deeply for the people you love.</p></article>
+        <article><span>05</span><p>You make ordinary moments special.</p></article>
+        <article><span>06</span><p>Your hugs feel like home.</p></article>
+        <article><span>07</span><p>You always know how to cheer me up.</p></article>
+        <article><span>08</span><p>You inspire me to be my best self.</p></article>
+        <article><span>09</span><p>You listen without judging me.</p></article>
+        <article><span>10</span><p>Your kindness shines in everything you do.</p></article>
+        <article><span>11</span><p>You make my world brighter.</p></article>
+        <article><span>12</span><p>You are my comfort person.</p></article>
+        <article><span>13</span><p>I love the way you understand me.</p></article>
+        <article><span>14</span><p>Your dreams inspire me.</p></article>
+        <article><span>15</span><p>You make every adventure unforgettable.</p></article>
+        <article><span>16</span><p>You turn my worries into calm.</p></article>
+        <article><span>17</span><p>You make me laugh on my hardest days.</p></article>
+        <article><span>18</span><p>My heart feels happiest with you.</p></article>
+        <article><span>19</span><p>I love every little version of you.</p></article>
+        <article><span>20</span><p>You are my favourite person to celebrate.</p></article>
+        <article><span>21</span><p>Because in every lifetime, I'd choose you.</p></article>
+      </div>
+    </section>
+
+    <!-- SECRET MESSAGE -->
+    <section class="section secret-section">
+      <p class="small-heading">PSSST... ONE MORE THING</p>
+      <h2>I have a secret for you 🤫</h2>
+      <p>There's something I haven't told you yet...</p>
+
+      <button class="main-button" onclick="revealSecret()">
+        Reveal your secret ❤️
+      </button>
+
+      <div id="secretMessage" class="secret-message hidden">
+        If I had to choose all over again, in every lifetime,
+        in every universe, I'd still choose you, Prem.
+        You're my favourite hello and my hardest goodbye.
+        I love you endlessly. ❤️
+      </div>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+    <section class="final-section">
+      <p class="small-heading">AND FINALLY...</p>
+      <h1>To 21 and to us! ❤️</h1>
+      <p>Happy birthday, my favourite human.</p>
+
+      <button class="main-button" onclick="startFireworks()">
+        One last surprise ✨
+      </button>
+
+      <p class="final-love">I LOVE YOU, PREM! 💗</p>
+    </section>
+
+    <footer>
+      Made with all my love, just for you. ♡
+    </footer>
+
+  </main>
+
+  <!-- MUSIC -->
+  <div id="backgroundMusic" hidden></div>
+
+  <!-- FIREWORKS -->
+  <canvas id="fireworksCanvas"></canvas>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
